@@ -1,0 +1,6 @@
+projectKey=FirmaElectServicio2
+serverUrl=http://localhost:9000
+serverVersion=9.9.3.79811
+dashboardUrl=http://localhost:9000/dashboard?id=FirmaElectServicio2
+ceTaskId=AY1wSc-gs8ahSnmR4yIL
+ceTaskUrl=http://localhost:9000/api/ce/task?id=AY1wSc-gs8ahSnmR4yIL

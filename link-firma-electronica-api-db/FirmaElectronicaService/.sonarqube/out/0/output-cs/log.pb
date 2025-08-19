@@ -1,0 +1,1 @@
+Roslyn version: 4.8.0.0Language version: CSharp7_3!Concurrent execution: enabled¿ªFile 'D:\PRODUCCION\DM_Web\FirmaElectronica\Fuentes\FirmaElectronicaService\FirmaElectronicaService\obj\Debug\.NETFramework,Version=v4.7.AssemblyAttributes.cs' was recognized as generated

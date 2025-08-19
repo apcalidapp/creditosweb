@@ -1,0 +1,317 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{F58B070E-8BAC-456A-8E0E-182AD6543686}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>DocumentosDigitalesService</RootNamespace>
+    <AssemblyName>DocumentosDigitalesService</AssemblyName>
+    <TargetFrameworkVersion>v4.7</TargetFrameworkVersion>
+    <MvcBuildViews>false</MvcBuildViews>
+    <UseIISExpress>true</UseIISExpress>
+    <IISExpressSSLPort />
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <Use64BitIISExpress />
+    <UseGlobalApplicationHostFile />
+    <TargetFrameworkProfile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="itextsharp, Version=5.5.13.0, Culture=neutral, PublicKeyToken=8354ae6d2174ddca, processorArchitecture=MSIL">
+      <HintPath>..\packages\iTextSharp.5.5.13\lib\itextsharp.dll</HintPath>
+    </Reference>
+    <Reference Include="log4net, Version=2.0.17.0, Culture=neutral, PublicKeyToken=669e0ddf0bb1aa2a, processorArchitecture=MSIL">
+      <HintPath>..\packages\log4net.2.0.17\lib\net45\log4net.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.13.0.3\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="Oracle.ManagedDataAccess, Version=4.122.1.0, Culture=neutral, PublicKeyToken=89b483f429c47342, processorArchitecture=MSIL">
+      <HintPath>..\packages\Oracle.ManagedDataAccess.12.2.20230118\lib\net40\Oracle.ManagedDataAccess.dll</HintPath>
+    </Reference>
+    <Reference Include="PresentationCore" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Web.DataVisualization" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Abstractions" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Web.Routing" />
+    <Reference Include="System.Xaml" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+    <Reference Include="Microsoft.Web.Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.Web.Infrastructure.1.0.0.0\lib\net40\Microsoft.Web.Infrastructure.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.Http">
+    </Reference>
+    <Reference Include="System.Net.Http.WebRequest">
+    </Reference>
+    <Reference Include="System.Web.Helpers, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.WebPages.3.0.0\lib\net45\System.Web.Helpers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Mvc, Version=5.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.Mvc.5.0.0\lib\net45\System.Web.Mvc.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Razor, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.Razor.3.0.0\lib\net45\System.Web.Razor.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.WebPages, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.WebPages.3.0.0\lib\net45\System.Web.WebPages.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.WebPages.Deployment, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.WebPages.3.0.0\lib\net45\System.Web.WebPages.Deployment.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.WebPages.Razor, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.WebPages.3.0.0\lib\net45\System.Web.WebPages.Razor.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="WindowsBase" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="App_Start\FilterConfig.cs" />
+    <Compile Include="App_Start\RouteConfig.cs" />
+    <Compile Include="Controllers\ActivoController.cs" />
+    <Compile Include="Controllers\AfiliacionController.cs" />
+    <Compile Include="Controllers\CartaBeneficiariosController.cs" />
+    <Compile Include="Controllers\CuentaController.cs" />
+    <Compile Include="Controllers\DocumentosController.cs" />
+    <Compile Include="Controllers\ErrorController.cs" />
+    <Compile Include="Controllers\graficoController.cs" />
+    <Compile Include="Controllers\PrevisionController.cs" />
+    <Compile Include="Controllers\SolicitudBeneficioController.cs" />
+    <Compile Include="Controllers\TokenController.cs" />
+    <Compile Include="Filter\AuthorizationAttribute.cs" />
+    <Compile Include="Global.asax.cs">
+      <DependentUpon>Global.asax</DependentUpon>
+    </Compile>
+    <Compile Include="Models\AceptacionDetalle.cs" />
+    <Compile Include="Models\AceptacionExpediente.cs" />
+    <Compile Include="Models\AesCrypto.cs" />
+    <Compile Include="Models\ArchivoEntity.cs" />
+    <Compile Include="Models\DocumentoAceptacionExpediente.cs" />
+    <Compile Include="Models\DocumentoLiqValidacion.cs" />
+    <Compile Include="Models\HeaderNAPageEventV4.cs" />
+    <Compile Include="Models\LidCronoCredCab.cs" />
+    <Compile Include="Models\LiquidacionCabecera.cs" />
+    <Compile Include="Models\LiquidacionDetalleBeneficio.cs" />
+    <Compile Include="Models\LiquidacionDetalleDescuentos.cs" />
+    <Compile Include="Models\LiquidacionDetalleDevolucion.cs" />
+    <Compile Include="Models\LiquidacionDetalleFormaPago.cs" />
+    <Compile Include="Models\LiquidacionDetalleObservacion.cs" />
+    <Compile Include="Models\LiquidacionDetalleRetJudicial.cs" />
+    <Compile Include="Models\LiqValidacion.cs" />
+    <Compile Include="Models\PreCCI.cs" />
+    <Compile Include="Models\RequestReporteCompletoPrevision.cs" />
+    <Compile Include="Models\PreNivApo.cs" />
+    <Compile Include="Models\PreDevApo.cs" />
+    <Compile Include="Models\PreFonSol.cs" />
+    <Compile Include="Models\PreCreditos.cs" />
+    <Compile Include="Models\CuentaIndividual.cs" />
+    <Compile Include="Models\CuentaConfiguracion.cs" />
+    <Compile Include="Models\CuentaAportes.cs" />
+    <Compile Include="Models\CuentaNoDescuento.cs" />
+    <Compile Include="Models\CuentaResulTotal.cs" />
+    <Compile Include="Models\CuentaDetalle.cs" />
+    <Compile Include="Models\CuentaCabecera.cs" />
+    <Compile Include="Models\CuentaResultado.cs" />
+    <Compile Include="Models\AsociadoPrevision.cs" />
+    <Compile Include="Models\AsociadoRequest.cs" />
+    <Compile Include="Models\BeneficioRequest.cs" />
+    <Compile Include="Models\Constantes.cs" />
+    <Compile Include="Models\ContextRequestParamEntity.cs" />
+    <Compile Include="Models\CRE301_DOCUMENTO.cs" />
+    <Compile Include="Models\CRE301_IMPRIME_DOC.cs" />
+    <Compile Include="Models\CreditoEntity.cs" />
+    <Compile Include="Models\CRE_DOC_REQ_EVAL.cs" />
+    <Compile Include="Models\CronogramaEntity.cs" />
+    <Compile Include="Models\CustomBorder.cs" />
+    <Compile Include="Models\DashedLine.cs" />
+    <Compile Include="Models\DataBase.cs" />
+    <Compile Include="Models\DataBaseConfig.cs" />
+    <Compile Include="Models\DeudaEntidadesEntity.cs" />
+    <Compile Include="Models\DeudaSBSEntity.cs" />
+    <Compile Include="Models\DocRequisito.cs" />
+    <Compile Include="Models\DocumentoCuentaIndividual.cs" />
+    <Compile Include="Models\DocumentoAutorizacionDescuento.cs" />
+    <Compile Include="Models\DocumentoAutorizacionDescuentoCEyONP.cs" />
+    <Compile Include="Models\DocumentoContratoCreditoV2.cs" />
+    <Compile Include="Models\DocumentoDetalleAportesNoPagados.cs" />
+    <Compile Include="Models\DocumentoGenerico.cs" />
+    <Compile Include="Models\DocumentoHojaResumenWebV2.cs" />
+    <Compile Include="Models\DocumentoInformeDesembolso.cs" />
+    <Compile Include="Models\DocumentoInformeDesembolsoChequeCD.cs" />
+    <Compile Include="Models\DocumentoPagare.cs" />
+    <Compile Include="Models\EECCDetalle.cs" />
+    <Compile Include="Models\EmailSmtp.cs" />
+    <Compile Include="Models\Entidad.cs" />
+    <Compile Include="Models\EnviarTokenCorreo.cs" />
+    <Compile Include="Models\ExceptionUtil.cs" />
+    <Compile Include="Models\FileResultCustom.cs" />
+    <Compile Include="Models\HeaderNAPageEventV2.cs" />
+    <Compile Include="Models\HeaderNAPageEventV3.cs" />
+    <Compile Include="Models\HeaderNAPageEventV5.cs" />
+    <Compile Include="Models\HeaderNAPageEventV4.cs" />
+    <Compile Include="Models\HeaderPAPageEventV2.cs" />
+    <Compile Include="Models\HeaderPAPageEvent.cs" />
+    <Compile Include="Models\HttpContextRequestEntity.cs" />
+    <Compile Include="Models\ILineDash.cs" />
+    <Compile Include="Models\InformeDesembolso.cs" />
+    <Compile Include="Models\InformeDesembolsoCab.cs" />
+    <Compile Include="Models\InformeDesembolsoDet.cs" />
+    <Compile Include="Models\PreCabecera.cs" />
+    <Compile Include="Models\Mensaje.cs" />
+    <Compile Include="Models\MensajeActivo.cs" />
+    <Compile Include="Models\MensajeDeprecated.cs" />
+    <Compile Include="Models\MensajeResponse.cs" />
+    <Compile Include="Models\MensajeSolicitudAfiliacion.cs" />
+    <Compile Include="Models\OracleHelper.cs" />
+    <Compile Include="Models\PRESOLWEB.cs" />
+    <Compile Include="Models\PRESOLWEBDOC.cs" />
+    <Compile Include="Models\PRE_SOL_AFILIACION.cs" />
+    <Compile Include="Models\ReporteCentralRiesgoEntity.cs" />
+    <Compile Include="Models\ReportePlanillaConceptoEntity.cs" />
+    <Compile Include="Models\ReportePlanillaEntity.cs" />
+    <Compile Include="Models\ReportePlanillaInformacionEntity.cs" />
+    <Compile Include="Models\RequestAgendamiento.cs" />
+    <Compile Include="Models\RequestAsociado.cs" />
+    <Compile Include="Models\RequestAsoid.cs" />
+    <Compile Include="Models\RequestAsoidCredid.cs" />
+    <Compile Include="Models\RequestAutoRecoCheque.cs" />
+    <Compile Include="Models\RequestCompraDeuda.cs" />
+    <Compile Include="Models\RequestCorreoCincoIntentosFallidos.cs" />
+    <Compile Include="Models\RequestCorreoDocumentosCredito.cs" />
+    <Compile Include="Models\RequestCorreoMensajeFacial.cs" />
+    <Compile Include="Models\RequestCuenta.cs" />
+    <Compile Include="Models\RequestCredito.cs" />
+    <Compile Include="Models\RequestDocumentoRequisito.cs" />
+    <Compile Include="Models\RequestReportePrevision.cs" />
+    <Compile Include="Models\RequestInformeDesembolso.cs" />
+    <Compile Include="Models\RequestLpdp.cs" />
+    <Compile Include="Models\RequestSendDocCredito.cs" />
+    <Compile Include="Models\RequestTipoDocCredito.cs" />
+    <Compile Include="Models\RequestTipoDocumento.cs" />
+    <Compile Include="Models\ResponseCuentaIndividual.cs" />
+    <Compile Include="Models\ResponseIntento.cs" />
+    <Compile Include="Models\SIO_CARTA_BEN_MOV.cs" />
+    <Compile Include="Models\SIO_COMPRA_DEUDA_DET.cs" />
+    <Compile Include="Models\SIO_CONTROL_ERROR.cs" />
+    <Compile Include="Models\SIO_SOLICITUD_BENEFICIO_ADJ.cs" />
+    <Compile Include="Models\SIO_SOLICITUD_BENEFICIO_CAB.cs" />
+    <Compile Include="Models\ObjectUtil.cs" />
+    <Compile Include="Models\SMSReponse.cs" />
+    <Compile Include="Models\SolidLine.cs" />
+    <Compile Include="Models\token.cs" />
+    <Compile Include="Models\TokenResponse.cs" />
+    <Compile Include="Models\WebConfig.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="favicon.ico" />
+    <Content Include="Global.asax" />
+    <Content Include="img\logodm.png" />
+    <Content Include="img\logodmdocumento.png" />
+    <Content Include="img\logominedu.bmp" />
+    <Content Include="img\logoonp.png" />
+    <Content Include="Web.config" />
+    <Content Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </Content>
+    <Content Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="App_Data\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="packages.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Properties\PublishProfiles\r.pubxml" />
+    <None Include="Web.Dev.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+    <None Include="Web.Prod.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Prod|AnyCPU'">
+    <OutputPath>bin\</OutputPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Dev|AnyCPU'">
+    <OutputPath>bin\</OutputPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <Target Name="MvcBuildViews" AfterTargets="AfterBuild" Condition="'$(MvcBuildViews)'=='true'">
+    <AspNetCompiler VirtualPath="temp" PhysicalPath="$(WebProjectOutputDir)" />
+  </Target>
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>55616</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>http://localhost:55616/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+</Project>

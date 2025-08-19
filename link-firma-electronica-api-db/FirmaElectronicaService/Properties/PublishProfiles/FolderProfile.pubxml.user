@@ -1,0 +1,70 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+https://go.microsoft.com/fwlink/?LinkID=208121.
+-->
+<Project>
+  <PropertyGroup>
+    <_PublishTargetUrl>D:\PublicarServicio</_PublishTargetUrl>
+    <History>True|2025-06-03T19:50:00.6563337Z||;</History>
+    <LastFailureDetails />
+  </PropertyGroup>
+  <ItemGroup>
+    <File Include="bin/App_global.asax.compiled">
+      <publishTime>06/03/2025 14:50:00</publishTime>
+    </File>
+    <File Include="bin/App_global.asax.dll">
+      <publishTime>06/03/2025 14:50:00</publishTime>
+    </File>
+    <File Include="bin/FirmaElectronicaService.dll">
+      <publishTime>06/03/2025 14:49:58</publishTime>
+    </File>
+    <File Include="bin/FirmaElectronicaService.pdb">
+      <publishTime>06/03/2025 14:49:58</publishTime>
+    </File>
+    <File Include="bin/itextsharp.dll">
+      <publishTime>01/22/2018 13:40:38</publishTime>
+    </File>
+    <File Include="bin/log4net.dll">
+      <publishTime>03/15/2024 06:57:40</publishTime>
+    </File>
+    <File Include="bin/Microsoft.Web.Infrastructure.dll">
+      <publishTime>07/25/2012 06:48:56</publishTime>
+    </File>
+    <File Include="bin/Newtonsoft.Json.dll">
+      <publishTime>06/03/2025 11:36:10</publishTime>
+    </File>
+    <File Include="bin/Oracle.ManagedDataAccess.dll">
+      <publishTime>01/18/2023 17:43:56</publishTime>
+    </File>
+    <File Include="bin/System.Web.Helpers.dll">
+      <publishTime>10/20/2023 15:33:58</publishTime>
+    </File>
+    <File Include="bin/System.Web.Mvc.dll">
+      <publishTime>10/20/2023 15:34:00</publishTime>
+    </File>
+    <File Include="bin/System.Web.Razor.dll">
+      <publishTime>10/20/2023 15:33:48</publishTime>
+    </File>
+    <File Include="bin/System.Web.WebPages.Deployment.dll">
+      <publishTime>10/20/2023 15:33:48</publishTime>
+    </File>
+    <File Include="bin/System.Web.WebPages.dll">
+      <publishTime>10/20/2023 15:33:50</publishTime>
+    </File>
+    <File Include="bin/System.Web.WebPages.Razor.dll">
+      <publishTime>10/20/2023 15:33:58</publishTime>
+    </File>
+    <File Include="favicon.ico">
+      <publishTime>06/03/2025 11:36:10</publishTime>
+    </File>
+    <File Include="packages.config">
+      <publishTime>06/03/2025 11:36:10</publishTime>
+    </File>
+    <File Include="PrecompiledApp.config">
+      <publishTime>06/03/2025 14:49:59</publishTime>
+    </File>
+    <File Include="Web.config">
+      <publishTime>06/03/2025 14:49:58</publishTime>
+    </File>
+  </ItemGroup>
+</Project>

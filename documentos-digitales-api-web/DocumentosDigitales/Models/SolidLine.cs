@@ -1,0 +1,30 @@
+﻿using iTextSharp.text.pdf;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Web;
+
+namespace DocumentosDigitales.Models
+{
+    public class SolidLine:LineDash
+    {
+        private int red=-1;
+        private int green=-1;
+        private int blue=-1;
+        private float lineaWidth=-1;
+        public void applyLineDash(PdfContentByte canvas) { 
+            if(red!=-1)
+                canvas.SetRGBColorStroke(red, green, blue);
+            if(lineaWidth!=-1)
+                canvas.SetLineWidth(lineaWidth);
+        }
+        public void setColor(int red, int green, int blue) {
+            this.red=red;
+            this.green=green;
+            this.blue=blue;
+        }
+        public void setLineaWidth(float width) {
+            this.lineaWidth=width;
+        }
+    }
+}

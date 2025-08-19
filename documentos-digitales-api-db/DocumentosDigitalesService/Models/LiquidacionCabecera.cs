@@ -1,0 +1,88 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Web;
+
+namespace DocumentosDigitalesService.Models
+{
+    public class LiquidacionCabecera
+    {
+        public string CIAID;
+        public string PVSLBENNR;
+        public string SELLO;
+        public string FOTO;
+        public string PVSLTIPBE;
+        public string PVSLFECBE;
+        public string ASOID;
+        public string ASOCODMOD;
+        public string ASOCODAUX;
+        public string PVSLULAP;
+        public string PVSLTAAP;
+        public string PVSLESTAD;
+        public string PVSEXPNRO;
+        public string USUARIO;
+        public string FREG;
+        public string HREG;
+        public string PVSESTLIQ;
+        public string PVSFANUL;
+        public string PVSUSUANUL;
+        public string PVSMOTANUL;
+        public string CNTANOMM;
+        public string TIPOCONT;
+        public string CNTFLAG;
+        public string PVSCOBASO;
+        public string ASOAPENOMDNI;
+        public string TIPDOCCOD;
+        public string ASODOCNUM;
+        public string USEID;
+        public string UPAGOID;
+        public string UPROID;
+        public string ASODIR;
+        public string ZIPID;
+        public string ASODESLAB;
+        public string ASODIRLAB;
+        public string ASODSTLABID;
+        public string ASORESNOM;
+        public string ASOFRESNOM;
+        public string ASORESCESE;
+        public string ASOFRESCESE;
+        public string ASONCTA;
+        public string MONLIQBEN;
+        public string MONDES;
+        public string MONDEV;
+        public string MONPAG;
+        public string ASODNI;
+        public string ASOTELF1;
+        public string CODOTRDOCIDE;
+        public string NUMOTRDOCIDE;
+        public string AUTDESAPO;
+        public string FECAUTDESAPO;
+        public string PVSTIPRET;
+        public string NUMOPEBAN;
+        public string FECOPEBAN;
+        public string NUMBENORI;
+        public string DIFERIDO;
+        public string FECDIFLIQ;
+        public string FORSOLBEN;
+        public string FLADES;
+        public string USUDES;
+        public string FECDES;
+        public string BENEFDES;
+        public string PVSESTDES;
+        public string OFIORIEXP;
+        public string IDTRAVIRTUAL;
+        public string APROBADO;
+        public string USR_APRUE;
+        public string ORIEXP;
+        public string USENOM;
+        public string DPTODES;
+        public string CIUDDES;
+        public string ZIPDES;
+        public string LIQUIDADOPOR;
+        public string DESBEN;
+        public string LIQBEN;
+        public string APROBADOPOR;
+        public string SALBEN;
+        public string REGPENABR;
+    }
+}
